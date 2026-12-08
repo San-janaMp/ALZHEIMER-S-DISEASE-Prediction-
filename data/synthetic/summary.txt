@@ -1,0 +1,21 @@
+============================================================
+SYNTHETIC DATASET SUMMARY
+============================================================
+Output directory : C:\Users\SANJANA M P\Desktop\AD DRIVE\ALZHEIMER'S DISEASE-ORIGINAL\ALZHEIMER_S DISEASE\data\synthetic
+Random seed      : 42
+Total patients   : 30
+Total visits     : 102
+MRI volumes      : 102
+
+Diagnosis distribution (unique patients):
+   CN: 10
+  MCI: 10
+   AD: 14
+
+MCI → AD converters: 4
+Missing values     : 4.3%
+
+Files:
+  Clinical CSV : C:\Users\SANJANA M P\Desktop\AD DRIVE\ALZHEIMER'S DISEASE-ORIGINAL\ALZHEIMER_S DISEASE\data\synthetic\clinical.csv
+  MRI directory: C:\Users\SANJANA M P\Desktop\AD DRIVE\ALZHEIMER'S DISEASE-ORIGINAL\ALZHEIMER_S DISEASE\data\synthetic\mri
+============================================================
